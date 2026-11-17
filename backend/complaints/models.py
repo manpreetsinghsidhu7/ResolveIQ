@@ -163,7 +163,9 @@ class Complaint(models.Model):
                 next_num = 1
             self.reference_number = f"REQ-{year}-{next_num:05d}"
 
-        if not self.priority:
+        if is_new and not self.priority_override_reason:
+            self.priority = self.compute_priority(self.severity, self.category)
+        elif not self.priority:
             self.priority = self.compute_priority(self.severity, self.category)
 
         if not self.sla_deadline:
