@@ -139,6 +139,7 @@ def article_detail_view(request, article_id):
 
     # Increment view count
     KnowledgeArticle.objects.filter(id=article_id).update(views_count=article.views_count + 1)
+    article.views_count += 1
 
     return JsonResponse({'article': serialize_article(article, full=True)})
 
