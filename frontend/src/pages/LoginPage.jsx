@@ -88,9 +88,9 @@ export default function LoginPage() {
         <div style={{ marginTop: 'var(--space-5)', padding: 'var(--space-4)', background: 'var(--bg)', borderRadius: 'var(--radius-md)', border: '1px solid var(--border)' }}>
           <div style={{ fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: 'var(--text-muted)', marginBottom: 'var(--space-2)' }}>Demo Credentials</div>
           <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', lineHeight: 1.9 }}>
-            <strong>Admin:</strong> admin / Admin@1234<br />
-            <strong>User:</strong> john.doe / User@1234<br />
-            <strong>Staff:</strong> jane.smith / Staff@1234
+            <strong>Admin:</strong> dinesh.reddy / Admin@1234<br />
+            <strong>User:</strong> manpreet.sidhu / User@1234<br />
+            <strong>Staff:</strong> yogansh.mahajan / Staff@1234
           </div>
         </div>
       </div>

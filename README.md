@@ -210,9 +210,11 @@ All accounts come pre-populated via the `seed_demo` command:
 
 | Role | Username | Password | Purpose |
 |------|----------|----------|---------|
-| **Administrator** | `admin` | `Admin@1234` | Full operational control, analytics, triage, incident linking, category management |
-| **Regular User** | `john.doe` | `User@1234` | Submit complaints, verify resolution, reopen issues, provide feedback |
-| **Responsible Staff** | `jane.smith` | `Staff@1234` | Assigned staff member for complaint handling |
+| **Administrator (Dinesh Reddy)** | `dinesh.reddy` | `Admin@1234` | Full operational control, analytics, triage, incident linking, category management |
+| **Regular User (Manpreet Singh Sidhu)** | `manpreet.sidhu` | `User@1234` | Submit complaints, view personal requests, verify resolution, submit feedback |
+| **Responsible Staff (Yogansh Mahajan)** | `yogansh.mahajan` | `Staff@1234` | Maintenance staff assigned to service requests |
+| **Student User (Ayush Gaur)** | `ayush.gaur` | `User@1234` | Department user submitting infrastructure requests |
+| **Student User (Harshit Aggarwal)** | `harshit.aggarwal` | `User@1234` | Department user submitting maintenance requests |
 
 ---
 
